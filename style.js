@@ -3,7 +3,7 @@ const fontname = "IBM Plex Sans";
 const fontweights = [300, 400]
 
 // Color properties
-const basecolor = "#777";
+const basecolor = "#111";
 const accentcolor = "#007";
 const highlightcolor = "#111";
 
